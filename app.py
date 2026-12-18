@@ -167,10 +167,9 @@ else:
             st.caption('Probabilities have not been recalibrated. Inputs may be individually valid yet implausible together.')
     audit(cls)
 
-st.sidebar.divider()
 
 st.sidebar.link_button(
-    "View Source Code on GitHub",
+    "View on GitHub",
     "https://github.com/JohnBernardConteh/applied-machine-learning-lab",
     icon=":material/code:",
     use_container_width=True
