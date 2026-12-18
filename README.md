@@ -1,7 +1,13 @@
 # Applied ML Lab
 **John Bernard Conteh | MSc Artificial Intelligence, University of Wolverhampton**
+## Live Application
 
-A post-assessment portfolio extension of the 7CS030 Concepts & Technologies of AI coursework (original mark: 67%). It contains three case studies, not the submitted assessment. Task 4 is intentionally excluded.
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://applied-machine-learning-lab.streamlit.app/)
+
+Explore the interactive machine learning application:
+https://applied-machine-learning-lab.streamlit.app/
+
+A post-assessment portfolio extension of the 7CS030 Concepts & Technologies of AI coursework. It contains three case studies, not the submitted assessment. Task 4 is intentionally excluded.
 
 | Case study | Development-selected model | Holdout or internal result |
 |---|---|---|
