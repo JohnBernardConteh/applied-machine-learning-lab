@@ -58,7 +58,7 @@ if page=='Overview':
             st.subheader(label);st.metric('Selected model',metric);st.caption(detail)
     st.subheader('How the experiments are evaluated')
     st.write('Prediction models use separate holdout sets and development cross-validation. Clustering is assessed with internal separation scores, resampling stability and sensitivity to feature choices. All results are research demonstrations on supplied coursework data, not current market valuations, funding decisions or player selection systems.')
-    st.caption('Task 4 is deliberately excluded. See the README and technical report for reproducibility and limitations.')
+    st.caption('See the README and technical report for reproducibility and limitations.')
 elif page.startswith('01'):
     st.title('House price regression');st.caption('King County, USA · Sale price in USD')
     m=next(r for r in reg['models'] if r['model']==reg['selected'])

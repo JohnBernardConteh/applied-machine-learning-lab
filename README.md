@@ -1,6 +1,6 @@
 # Applied ML Lab
 
-**John Bernard Conteh | MSc Artificial Intelligence, University of Wolverhampton**
+**John Bernard Conteh**
 
 ## Live Application
 
@@ -38,12 +38,11 @@ An interactive machine learning portfolio project developed as an extension of t
 - NumPy
 - Scikit-learn
 - Streamlit
-- Git
 - GitHub
 
 ## Run Locally
 
-Requires Python 3.12.
+Requires Python 3.13.
 
     python -m pip install -r requirements.txt
     streamlit run app.py
@@ -61,7 +60,7 @@ Pre-trained model artefacts are included, so retraining is optional.
 
 ## Limitations
 
-This project is a post-assessment portfolio extension of the original coursework. Task 4 is intentionally excluded.
+This project is a post-assessment portfolio extension of the original coursework.
 
 The results are based on coursework datasets and internal evaluation using revised experimental methods. They have not been externally validated and should not be used for real-world property valuations, funding allocation or recruitment decisions.
 
@@ -70,8 +69,5 @@ Raw datasets are excluded from the public repository. Redistribution of derived 
 ## Author
 
 **John Bernard Conteh**
-
-MSc Artificial Intelligence  
-University of Wolverhampton, United Kingdom
 
 GitHub: https://github.com/JohnBernardConteh
