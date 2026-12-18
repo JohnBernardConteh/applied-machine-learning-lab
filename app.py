@@ -43,7 +43,7 @@ def audit(meta):
 
 st.sidebar.title('Applied ML Lab')
 page=st.sidebar.radio('Case study',['Overview','01 · House price regression','02 · Country clustering','03 · NBA career classification'])
-st.sidebar.caption('John Bernard Conteh | MSc Artificial Intelligence')
+st.sidebar.caption('John Bernard Conteh')
 required=['regression.json','clustering.json','classification.json','regression.joblib','classification.joblib']
 if not all((A/x).exists() for x in required):
     st.error('Experiment artifacts are missing. Place the supplied datasets in data/ and run python analysis.py before starting the dashboard.')
@@ -166,3 +166,12 @@ else:
             st.write('Above development threshold' if p>=cls['threshold'] else 'Below development threshold')
             st.caption('Probabilities have not been recalibrated. Inputs may be individually valid yet implausible together.')
     audit(cls)
+
+st.sidebar.divider()
+
+st.sidebar.link_button(
+    "View Source Code on GitHub",
+    "https://github.com/JohnBernardConteh/applied-machine-learning-lab",
+    icon=":material/code:",
+    use_container_width=True
+)
