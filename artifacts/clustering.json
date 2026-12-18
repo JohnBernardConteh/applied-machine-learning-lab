@@ -1,0 +1,167 @@
+{
+  "audit": {
+    "raw_rows": 167,
+    "duplicate_rows": 0,
+    "missing": {
+      "country": 0,
+      "child_mort": 0,
+      "exports": 0,
+      "health": 0,
+      "imports": 0,
+      "income": 0,
+      "inflation": 0,
+      "life_expec": 0,
+      "total_fer": 0,
+      "gdpp": 0
+    },
+    "rows": 167
+  },
+  "models": [
+    {
+      "model": "K-means k=2",
+      "k": 2,
+      "silhouette": 0.35484166291933467,
+      "DB index": 1.1330390400983477,
+      "smallest cluster": 62,
+      "stability ARI": 0.8685921096583747,
+      "stability SD": 0.09241154421252479
+    },
+    {
+      "model": "Ward k=2",
+      "k": 2,
+      "silhouette": 0.3420456909241526,
+      "DB index": 1.1780985697969006,
+      "smallest cluster": 63,
+      "stability ARI": 0.640134458485915,
+      "stability SD": 0.19462649234506166
+    },
+    {
+      "model": "K-means k=3",
+      "k": 3,
+      "silhouette": 0.23634010752802675,
+      "DB index": 1.422646150918996,
+      "smallest cluster": 43,
+      "stability ARI": 0.8104355430716396,
+      "stability SD": 0.2065095732205669
+    },
+    {
+      "model": "Ward k=3",
+      "k": 3,
+      "silhouette": 0.35703471911894663,
+      "DB index": 0.9211639109610941,
+      "smallest cluster": 3,
+      "stability ARI": 0.5831975831594207,
+      "stability SD": 0.19704124597614417
+    },
+    {
+      "model": "K-means k=4",
+      "k": 4,
+      "silhouette": 0.25172306270821376,
+      "DB index": 1.1375669504503771,
+      "smallest cluster": 3,
+      "stability ARI": 0.78511820558325,
+      "stability SD": 0.1057566023892776
+    },
+    {
+      "model": "Ward k=4",
+      "k": 4,
+      "silhouette": 0.23407312330941993,
+      "DB index": 1.0111822701377244,
+      "smallest cluster": 3,
+      "stability ARI": 0.4337802280690772,
+      "stability SD": 0.15022705514211493
+    },
+    {
+      "model": "K-means k=5",
+      "k": 5,
+      "silhouette": 0.25724578671260623,
+      "DB index": 0.9670461076278174,
+      "smallest cluster": 1,
+      "stability ARI": 0.7096076651483689,
+      "stability SD": 0.10842381686811917
+    },
+    {
+      "model": "Ward k=5",
+      "k": 5,
+      "silhouette": 0.2404884061218758,
+      "DB index": 0.84913403549675,
+      "smallest cluster": 1,
+      "stability ARI": 0.44926224363379363,
+      "stability SD": 0.14840655828872432
+    },
+    {
+      "model": "K-means k=6",
+      "k": 6,
+      "silhouette": 0.24379380880831916,
+      "DB index": 1.002965071642856,
+      "smallest cluster": 1,
+      "stability ARI": 0.7881448860239822,
+      "stability SD": 0.16713048828948524
+    },
+    {
+      "model": "Ward k=6",
+      "k": 6,
+      "silhouette": 0.19411965694236985,
+      "DB index": 1.0740379267332976,
+      "smallest cluster": 1,
+      "stability ARI": 0.5112759391277086,
+      "stability SD": 0.16768287501915943
+    },
+    {
+      "model": "Mean shift (comparison)",
+      "k": 4,
+      "silhouette": 0.33498393258196607,
+      "DB index": 0.6512108917774445,
+      "smallest cluster": 1,
+      "stability ARI": null,
+      "stability SD": null
+    }
+  ],
+  "selected": "K-means k=2",
+  "profiles": [
+    {
+      "group": "Group 1",
+      "countries": 62,
+      "child_mort": 75.7,
+      "exports": 24.35,
+      "health": 5.37,
+      "imports": 41.5,
+      "income": 2410.0,
+      "inflation": 8.785,
+      "life_expec": 61.3,
+      "total_fer": 4.71,
+      "gdpp": 994.0
+    },
+    {
+      "group": "Group 2",
+      "countries": 105,
+      "child_mort": 10.6,
+      "exports": 39.8,
+      "health": 6.93,
+      "imports": 45.3,
+      "income": 18300.0,
+      "inflation": 3.62,
+      "life_expec": 76.3,
+      "total_fer": 1.92,
+      "gdpp": 10800.0
+    }
+  ],
+  "PCA explained variance": [
+    0.5162958330503223,
+    0.17490321210267024
+  ],
+  "sensitivity": [
+    {
+      "representation": "All indicators, log income/GDP",
+      "ARI vs selected": 1.0
+    },
+    {
+      "representation": "Economy only (3 indicators)",
+      "ARI vs selected": 0.39178896236081984
+    },
+    {
+      "representation": "All indicators, no log",
+      "ARI vs selected": 0.860373475539654
+    }
+  ]
+}
